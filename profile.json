@@ -1,0 +1,26 @@
+{
+  "username": "MuhammadDaniyal341",
+  "name": "Rao Muhammad Daniyal",
+  "accent": "#d7ff3c",
+  "roles": ["SOC Analyst", "Blue Team", "Founder @TriberSec"],
+  "chips": ["@MuhammadDaniyal341", "shipping in public"],
+  "headlines": [
+    "SOC Analyst · Blue Team",
+    "Defending Digital Systems that earn trust",
+    "Open source: Password_checker, Danii, ExploitDF"
+  ],
+  "about": "SOC Analyst | Cybersecurity Professional | Blue Team | SIEM | Threat Detection | Incident Response | Security Automation | Founder of @TriberSec | Cybersecurity Mentor | Tech Content Creator",
+  "now": "Defending Digital Systems that earn trust",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "rao-muhammad-daniyal", "url": "https://www.linkedin.com/in/rao-muhammad-daniyal/"},
+    {"kind": "github", "label": "GitHub", "handle": "MuhammadDaniyal341", "url": "https://github.com/MuhammadDaniyal341"},
+    {"kind": "instagram", "label": "Instagram", "handle": "techwithdanii", "url": "https://www.instagram.com/techwithdanii/"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "Password_checker", "description": "Password checking tool", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "Danii", "description": "Hello World, This is my Github profile", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "ExploitDF", "description": "Lightweight Metasploit-like command-line framework focused on modular offensive tooling (auxiliary modules, scanners and in future payloads & exploits)", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["python", "windows", "kali", "docker"]
+}
